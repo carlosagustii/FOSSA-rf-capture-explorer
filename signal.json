@@ -1,0 +1,435 @@
+{
+  "sat_id": "FO022",
+  "tle": {
+    "line1": "1 66779U 25276DU  26183.67981630  .00008432  00000-0  41023-3 0  9997",
+    "line2": "2 66779  97.4176 256.5921 0006791  88.1414 272.0598 15.18622737 32752"
+  },
+  "timestamp_start": "2026-07-03 10:14:12.652",
+  "timestamp_end": "2026-07-03 10:22:12.652",
+  "center_frequency_hz": 2075000000.0,
+  "iq_sample_rate_hz": 2000000.0,
+  "rf_bandwidth_hz": 2000000.0,
+  "fft_order": 10,
+  "fft_time_avg": 1.0,
+  "fft_sample_rate_hz": 2000000.0,
+  "fft_window": "hamming",
+  "description": "Captura banda S (2.075 GHz) con ganancia manual 30dB \u00e2\u20ac\u201d FFT onboard (order 10) con averaging 1s",
+  "doppler_geolocation": {
+    "pass_max_shift_hz": 48256.6,
+    "pass_excursion_hz": 96504.5,
+    "method": "single-satellite Doppler (FDOA) least-squares, TLE ephemeris, TEME->ECEF, WGS84 surface constraint",
+    "note": "single-satellite Doppler fixes have a left/right ambiguity and use a proxy observer; treat error_km as an estimate",
+    "carriers": [
+      {
+        "id": 1,
+        "freq_offset_hz": -905177.8,
+        "abs_freq_mhz": 2074.094822,
+        "confidence": 0.985,
+        "tca_s": -17.2,
+        "comment": "",
+        "modulation_fft": "OOK (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 2,
+        "freq_offset_hz": -930462.0,
+        "abs_freq_mhz": 2074.069538,
+        "confidence": 0.979,
+        "tca_s": -137.2,
+        "comment": "",
+        "modulation_fft": "OOK (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 43.6617,
+          "lon": 2.7987,
+          "error_km": 24.8,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:11:55",
+          "residual_hz": 829.8
+        }
+      },
+      {
+        "id": 3,
+        "freq_offset_hz": 885821.9,
+        "abs_freq_mhz": 2075.885822,
+        "confidence": 0.932,
+        "tca_s": 14.8,
+        "comment": "",
+        "modulation_fft": "digital (unclassified, approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 4,
+        "freq_offset_hz": -882708.1,
+        "abs_freq_mhz": 2074.117292,
+        "confidence": 0.931,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "digital (unclassified, approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 5,
+        "freq_offset_hz": -847291.4,
+        "abs_freq_mhz": 2074.152709,
+        "confidence": 0.931,
+        "tca_s": 22.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 6,
+        "freq_offset_hz": -791946.6,
+        "abs_freq_mhz": 2074.208053,
+        "confidence": 0.929,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.1053,
+          "lon": -5.2751,
+          "error_km": 23.3,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:25:31",
+          "residual_hz": 558.9
+        }
+      },
+      {
+        "id": 7,
+        "freq_offset_hz": 865009.9,
+        "abs_freq_mhz": 2075.86501,
+        "confidence": 0.928,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 8,
+        "freq_offset_hz": -737930.1,
+        "abs_freq_mhz": 2074.26207,
+        "confidence": 0.928,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 34.5243,
+          "lon": -4.4452,
+          "error_km": 42.8,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:25:31",
+          "residual_hz": 1033.4
+        }
+      },
+      {
+        "id": 9,
+        "freq_offset_hz": 779750.8,
+        "abs_freq_mhz": 2075.779751,
+        "confidence": 0.928,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 10,
+        "freq_offset_hz": 795970.4,
+        "abs_freq_mhz": 2075.79597,
+        "confidence": 0.928,
+        "tca_s": 38.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.082,
+          "lon": -5.2603,
+          "error_km": 23.2,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:14:51",
+          "residual_hz": 558.3
+        }
+      },
+      {
+        "id": 11,
+        "freq_offset_hz": -758295.3,
+        "abs_freq_mhz": 2074.241705,
+        "confidence": 0.928,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 12,
+        "freq_offset_hz": 759988.5,
+        "abs_freq_mhz": 2075.759989,
+        "confidence": 0.927,
+        "tca_s": 30.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.0404,
+          "lon": -5.2476,
+          "error_km": 22.9,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:14:43",
+          "residual_hz": 554.1
+        }
+      },
+      {
+        "id": 13,
+        "freq_offset_hz": -864560.9,
+        "abs_freq_mhz": 2074.135439,
+        "confidence": 0.927,
+        "tca_s": 30.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.1223,
+          "lon": -5.3128,
+          "error_km": 22.5,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:14:43",
+          "residual_hz": 546.2
+        }
+      },
+      {
+        "id": 14,
+        "freq_offset_hz": -703071.0,
+        "abs_freq_mhz": 2074.296929,
+        "confidence": 0.927,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 15,
+        "freq_offset_hz": -617099.7,
+        "abs_freq_mhz": 2074.3829,
+        "confidence": 0.927,
+        "tca_s": 22.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 16,
+        "freq_offset_hz": 831207.1,
+        "abs_freq_mhz": 2075.831207,
+        "confidence": 0.926,
+        "tca_s": 14.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 17,
+        "freq_offset_hz": -668067.5,
+        "abs_freq_mhz": 2074.331932,
+        "confidence": 0.925,
+        "tca_s": 38.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 18,
+        "freq_offset_hz": -562863.4,
+        "abs_freq_mhz": 2074.437137,
+        "confidence": 0.925,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.0528,
+          "lon": -5.2097,
+          "error_km": 22.3,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:25:31",
+          "residual_hz": 546.7
+        }
+      },
+      {
+        "id": 19,
+        "freq_offset_hz": 597804.7,
+        "abs_freq_mhz": 2075.597805,
+        "confidence": 0.924,
+        "tca_s": 30.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.0299,
+          "lon": -5.2235,
+          "error_km": 22.3,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:14:43",
+          "residual_hz": 545.0
+        }
+      },
+      {
+        "id": 20,
+        "freq_offset_hz": -578860.3,
+        "abs_freq_mhz": 2074.42114,
+        "confidence": 0.924,
+        "tca_s": 22.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.0792,
+          "lon": -5.1878,
+          "error_km": 22.4,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:14:35",
+          "residual_hz": 549.5
+        }
+      },
+      {
+        "id": 21,
+        "freq_offset_hz": 653506.8,
+        "abs_freq_mhz": 2075.653507,
+        "confidence": 0.923,
+        "tca_s": 38.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 22,
+        "freq_offset_hz": -829263.4,
+        "abs_freq_mhz": 2074.170737,
+        "confidence": 0.923,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.0606,
+          "lon": -5.2632,
+          "error_km": 22.7,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:25:31",
+          "residual_hz": 554.0
+        }
+      },
+      {
+        "id": 23,
+        "freq_offset_hz": 632870.3,
+        "abs_freq_mhz": 2075.63287,
+        "confidence": 0.923,
+        "tca_s": 38.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 35.9966,
+          "lon": -5.2233,
+          "error_km": 22.6,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:14:51",
+          "residual_hz": 553.6
+        }
+      },
+      {
+        "id": 24,
+        "freq_offset_hz": -966993.6,
+        "abs_freq_mhz": 2074.033006,
+        "confidence": 0.922,
+        "tca_s": 30.8,
+        "comment": "",
+        "modulation_fft": "OOK (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 25,
+        "freq_offset_hz": -774942.6,
+        "abs_freq_mhz": 2074.225057,
+        "confidence": 0.922,
+        "tca_s": 38.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 35.9233,
+          "lon": -5.2082,
+          "error_km": 26.0,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:14:51",
+          "residual_hz": 636.7
+        }
+      },
+      {
+        "id": 26,
+        "freq_offset_hz": 722912.0,
+        "abs_freq_mhz": 2075.722912,
+        "confidence": 0.921,
+        "tca_s": 30.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null
+      },
+      {
+        "id": 27,
+        "freq_offset_hz": 743175.3,
+        "abs_freq_mhz": 2075.743175,
+        "confidence": 0.921,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.0655,
+          "lon": -5.2134,
+          "error_km": 22.6,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:25:31",
+          "residual_hz": 553.0
+        }
+      },
+      {
+        "id": 28,
+        "freq_offset_hz": 848932.0,
+        "abs_freq_mhz": 2075.848932,
+        "confidence": 0.92,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 36.0674,
+          "lon": -5.263,
+          "error_km": 22.7,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:25:31",
+          "residual_hz": 554.2
+        }
+      },
+      {
+        "id": 29,
+        "freq_offset_hz": -633777.6,
+        "abs_freq_mhz": 2074.366222,
+        "confidence": 0.92,
+        "tca_s": 678.8,
+        "comment": "",
+        "modulation_fft": "PSK-family: BPSK/QPSK/\u2026 (approx)",
+        "modulation_iq": null,
+        "emitter": {
+          "lat": 32.1461,
+          "lon": 16.6182,
+          "error_km": 20.8,
+          "ambiguous_left_right": true,
+          "closest_approach_utc": "2026-07-03 10:25:31",
+          "residual_hz": 555.4
+        }
+      }
+    ]
+  }
+}

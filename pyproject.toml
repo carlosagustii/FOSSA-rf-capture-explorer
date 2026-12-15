@@ -1,0 +1,16 @@
+[project]
+name = "fossa-rf-explorer"
+version = "0.1.0"
+description = "Streamlit app to visualise a FOSSA RF capture and validate its detected carriers"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.40",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "plotly>=5.20",
+    "folium>=0.17",
+    "streamlit-folium>=0.22",
+    "scipy>=1.17.1",
+    "sgp4>=2.27",
+]
